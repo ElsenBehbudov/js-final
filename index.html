@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS FINAL PROJECT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/fccf2f0b12.js" crossorigin="anonymous"></script>
+</head>
+<body class="light-mode">
+    <header class="header">
+        <div class="header-left">
+            <h1 class="title">Tapşırıq Meneceri</h1>
+            <p>Tapşırıqlarınızı effektiv idarə edin</p>
+        </div>
+        <div class="header-right">
+            <button class="sun">🌞</button>
+            <button class="moon">🌙</button>
+        </div>
+    </header>
+    <main class="main">
+        <div class="card-container">
+        <div class="card-left">
+            <div class="card-left-title">
+                <p>Ümumi Tapşırıq</p>
+                <span class="left-point">0</span>
+            </div>
+            <div class="card-left-icon">
+                <p>🔘</p>
+            </div>
+        </div>
+
+        <div class="card-center">
+            <div class="card-left-title">
+                <p>Aktiv</p>
+                <span class="center-point">0</span>
+            </div>
+            <div class="card-left-icon">
+                <p>🔘</p>
+            </div>
+        </div>
+
+        <div class="card-right">
+            <div class="card-left-title">
+                <p>Tamamlandi</p>
+                <span class="right-point">0</span>
+            </div>
+            <div class="card-left-icon">
+                <p>✅</p>
+            </div>
+        </div>
+    </div>
+
+
+        <div class="input-container">
+            <div class="input-left">
+                <input placeholder="Yeni tapşırıq əlavə edin..." type="text">
+            </div>
+
+            <div class="input-center">
+                <button class="toggle-btn">Asagi▼</button>
+                
+                
+                <div class="hidden-btn">
+                    <div class="hidden-item">Asagi</div>
+                    <div class="hidden-item">Orta</div>
+                    <div class="hidden-item">Yuksek</div>
+                </div>
+            </div>
+
+            <div class="input-right">
+                <button class="right-btn">Elave et</button>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <div class="search-left">
+                <input placeholder="🔍Tapşırıq axtar..." type="search">
+            </div>
+
+            <div class="search-center">
+                <button class="all">Hammisi</button>
+                <button class="ready">Aktiv</button>
+                <button class="complate">Tamamlandi</button>
+            </div>
+
+            <div class="search-right">
+                <button class="inbox">📥</button>
+                <button class="outbox">📤</button>
+            </div>
+        </div>
+
+        <div class="box">
+    <div class="circle"></div>
+    <div class="text1">Heç bir tapşırıq tapılmadı</div>
+    <div class="text2">Yeni tapşırıq əlavə etməklə başlayın</div>
+</div>
+<div class="task-list"></div>
+    </main>
+    <script src="./main.js"></script>
+</body>
+</html>
